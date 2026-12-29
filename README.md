@@ -1,2 +1,2 @@
 # mind-shelf
-help ti make life easier
+help to make life easier
